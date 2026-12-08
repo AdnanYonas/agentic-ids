@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the accompanying article."
-title: "Beyond Flow-Level Accuracy: Explainable Incident-Level DDoS Detection with Synthetic Incident Augmentation"
+title: "agentic-ids: incident-level DoS/DDoS triage benchmark"
 authors:
   - family-names: Younas
     given-names: Adnan
@@ -12,4 +12,5 @@ authors:
     orcid: "https://orcid.org/0009-0004-3577-4353"
 repository-code: "https://github.com/AdnanYonas/agentic-ids"
 license: MIT
-date-released: "2026-10-04"
+date-released: "2026-12-08"
+version: "2.0"

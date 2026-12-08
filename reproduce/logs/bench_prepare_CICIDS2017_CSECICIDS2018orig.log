@@ -1,0 +1,5 @@
+  CICIDS2017 wed: 397,914 flows (72,909 DoS/DDoS), key=dst ip, 8.46 h, 18 s
+  CICIDS2017 fri: 512,022 flows (59,617 DoS/DDoS), key=dst ip, 8.05 h, 17 s
+  CSECICIDS2018orig 20-02: 7,396,466 flows (59,779 DoS/DDoS), key=dst ip, 12.0 h, 225 s
+  CSECICIDS2018orig 21-02: 422,199 flows (61,377 DoS/DDoS), key=dst port, 8.79 h, 17 s
+prepare done

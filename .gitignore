@@ -11,3 +11,11 @@ data/raw/*.csv
 data/raw/CICDDoS2019_sampled/*.csv.gz
 data/raw/CICDDoS2019_sampled/*.done
 data/ddos2019/
+# v2 benchmark: raw downloads and large intermediate tables are not redistributed
+data/raw/**/*.zip
+data/raw/**/*.csv
+data/bench/*.parquet
+data/bench/scores/
+data/bench/candidates/
+!data/bench/candidates.zip
+results_bench.zip

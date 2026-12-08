@@ -1,0 +1,770 @@
+{
+ "CSECICIDS2018orig__P1__lgbm__s0": {
+  "n": 9385174,
+  "f1": 0.9973059352412412,
+  "precision": 0.9955870051040407,
+  "recall": 0.9990308112798968,
+  "alerts": 247451,
+  "false_alerts": 1092,
+  "sec": 86
+ },
+ "CSECICIDS2018orig__P2-15-02__lgbm__s0": {
+  "n": 1046009,
+  "f1": 0.269639564124057,
+  "precision": 0.9983860955927994,
+  "recall": 0.1558678166489001,
+  "alerts": 8055,
+  "false_alerts": 13,
+  "sec": 62
+ },
+ "CSECICIDS2018orig__P2-16-02__lgbm__s0": {
+  "n": 520500,
+  "f1": 0.35930821985886097,
+  "precision": 0.2378466815508174,
+  "recall": 0.7342884612780478,
+  "alerts": 227983,
+  "false_alerts": 173758,
+  "sec": 69
+ },
+ "CSECICIDS2018orig__P2-20-02__lgbm__s0": {
+  "n": 7396466,
+  "f1": 0.002407370256631842,
+  "precision": 0.015531660692951015,
+  "recall": 0.0013048060355643285,
+  "alerts": 5022,
+  "false_alerts": 4944,
+  "sec": 50
+ },
+ "CSECICIDS2018orig__P2-21-02__lgbm__s0": {
+  "n": 422199,
+  "f1": 0.054888290286800825,
+  "precision": 0.9994229659549914,
+  "recall": 0.028219039705427114,
+  "alerts": 1733,
+  "false_alerts": 1,
+  "sec": 67
+ },
+ "CSECICIDS2018orig__P3-DDoS_attacks-LOIC-HTTP__lgbm__s0": {
+  "n": 1209074,
+  "f1": 0.002599133622125958,
+  "precision": 0.3236514522821577,
+  "recall": 0.0013048060355643285,
+  "alerts": 241,
+  "false_alerts": 163,
+  "sec": 60,
+  "held_type": "DDoS attacks-LOIC-HTTP",
+  "unseen_type_recall": 0.0013048060355643285
+ },
+ "CSECICIDS2018orig__P3-DDOS_attack-HOIC__lgbm__s0": {
+  "n": 418269,
+  "f1": 3.3530042918454936e-05,
+  "precision": 1.0,
+  "recall": 1.6765302529884153e-05,
+  "alerts": 1,
+  "false_alerts": 0,
+  "sec": 67,
+  "held_type": "DDOS attack-HOIC",
+  "unseen_type_recall": 1.6765302529884153e-05
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-Hulk__lgbm__s0": {
+  "n": 505937,
+  "f1": 0.19706604244582163,
+  "precision": 0.11987444807343987,
+  "recall": 0.5534583802119192,
+  "alerts": 274946,
+  "false_alerts": 241987,
+  "sec": 66,
+  "held_type": "DoS attacks-Hulk",
+  "unseen_type_recall": 0.5534583802119192
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-GoldenEye__lgbm__s0": {
+  "n": 80462,
+  "f1": 0.6503622893429943,
+  "precision": 0.99984980474617,
+  "recall": 0.48191404647571245,
+  "alerts": 19974,
+  "false_alerts": 3,
+  "sec": 65,
+  "held_type": "DoS attacks-GoldenEye",
+  "unseen_type_recall": 0.48191404647571245
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-SlowHTTPTest__lgbm__s0": {
+  "n": 14333,
+  "f1": 0.0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "alerts": 0,
+  "false_alerts": 0,
+  "sec": 67,
+  "held_type": "DoS attacks-SlowHTTPTest",
+  "unseen_type_recall": 0.0
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-Slowloris__lgbm__s0": {
+  "n": 109870,
+  "f1": 0.6375955990876158,
+  "precision": 1.0,
+  "recall": 0.46799290919834546,
+  "alerts": 4752,
+  "false_alerts": 0,
+  "sec": 61,
+  "held_type": "DoS attacks-Slowloris",
+  "unseen_type_recall": 0.46799290919834546
+ },
+ "CSECICIDS2018orig__P3-DDOS_attack-LOIC-UDP__lgbm__s0": {
+  "n": 3413,
+  "f1": 0.9991321955452704,
+  "precision": 1.0,
+  "recall": 0.9982658959537573,
+  "alerts": 1727,
+  "false_alerts": 0,
+  "sec": 67,
+  "held_type": "DDOS attack-LOIC-UDP",
+  "unseen_type_recall": 0.9982658959537573
+ },
+ "CSECICIDS2018orig__P1__lgbm__s1": {
+  "n": 9385174,
+  "f1": 0.9971990042703042,
+  "precision": 0.9953578008338989,
+  "recall": 0.999047032011614,
+  "alerts": 247512,
+  "false_alerts": 1149,
+  "sec": 82
+ },
+ "CSECICIDS2018orig__P2-15-02__lgbm__s1": {
+  "n": 1046009,
+  "f1": 0.08378809815495415,
+  "precision": 0.9903466432645898,
+  "recall": 0.043744548890396355,
+  "alerts": 2279,
+  "false_alerts": 22,
+  "sec": 61
+ },
+ "CSECICIDS2018orig__P2-16-02__lgbm__s1": {
+  "n": 520500,
+  "f1": 0.5087542087542087,
+  "precision": 0.38856228525712,
+  "recall": 0.7366040597451488,
+  "alerts": 139993,
+  "false_alerts": 85597,
+  "sec": 73
+ },
+ "CSECICIDS2018orig__P2-20-02__lgbm__s1": {
+  "n": 7396466,
+  "f1": 0.0024035498582521877,
+  "precision": 0.01521951219512195,
+  "recall": 0.0013048060355643285,
+  "alerts": 5125,
+  "false_alerts": 5047,
+  "sec": 49
+ },
+ "CSECICIDS2018orig__P2-21-02__lgbm__s1": {
+  "n": 422199,
+  "f1": 0.06011378002528445,
+  "precision": 0.999474513925381,
+  "recall": 0.030988806882056796,
+  "alerts": 1903,
+  "false_alerts": 1,
+  "sec": 66
+ },
+ "CSECICIDS2018orig__P3-DDoS_attacks-LOIC-HTTP__lgbm__s1": {
+  "n": 1209074,
+  "f1": 0.0025958034510874086,
+  "precision": 0.24528301886792453,
+  "recall": 0.0013048060355643285,
+  "alerts": 318,
+  "false_alerts": 240,
+  "sec": 63,
+  "held_type": "DDoS attacks-LOIC-HTTP",
+  "unseen_type_recall": 0.0013048060355643285
+ },
+ "CSECICIDS2018orig__P3-DDOS_attack-HOIC__lgbm__s1": {
+  "n": 418269,
+  "f1": 0.0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "alerts": 0,
+  "false_alerts": 0,
+  "sec": 67,
+  "held_type": "DDOS attack-HOIC",
+  "unseen_type_recall": 0.0
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-Hulk__lgbm__s1": {
+  "n": 505937,
+  "f1": 0.31933135371377197,
+  "precision": 0.19211239344530817,
+  "recall": 0.9453577605749693,
+  "alerts": 293042,
+  "false_alerts": 236745,
+  "sec": 66,
+  "held_type": "DoS attacks-Hulk",
+  "unseen_type_recall": 0.9453577605749693
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-GoldenEye__lgbm__s1": {
+  "n": 80462,
+  "f1": 0.6345875065893516,
+  "precision": 0.9998961740123553,
+  "recall": 0.4647812552785888,
+  "alerts": 19263,
+  "false_alerts": 2,
+  "sec": 66,
+  "held_type": "DoS attacks-GoldenEye",
+  "unseen_type_recall": 0.4647812552785888
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-SlowHTTPTest__lgbm__s1": {
+  "n": 14333,
+  "f1": 0.0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "alerts": 0,
+  "false_alerts": 0,
+  "sec": 67,
+  "held_type": "DoS attacks-SlowHTTPTest",
+  "unseen_type_recall": 0.0
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-Slowloris__lgbm__s1": {
+  "n": 109870,
+  "f1": 0.642561154925812,
+  "precision": 0.9997920133111481,
+  "recall": 0.47340949379554853,
+  "alerts": 4808,
+  "false_alerts": 1,
+  "sec": 63,
+  "held_type": "DoS attacks-Slowloris",
+  "unseen_type_recall": 0.47340949379554853
+ },
+ "CSECICIDS2018orig__P3-DDOS_attack-LOIC-UDP__lgbm__s1": {
+  "n": 3413,
+  "f1": 0.9976825028968713,
+  "precision": 1.0,
+  "recall": 0.9953757225433526,
+  "alerts": 1722,
+  "false_alerts": 0,
+  "sec": 66,
+  "held_type": "DDOS attack-LOIC-UDP",
+  "unseen_type_recall": 0.9953757225433526
+ },
+ "CSECICIDS2018orig__P1__lgbm__s2": {
+  "n": 9385174,
+  "f1": 0.997308248094523,
+  "precision": 0.9954829012864439,
+  "recall": 0.999140301218988,
+  "alerts": 247504,
+  "false_alerts": 1118,
+  "sec": 82
+ },
+ "CSECICIDS2018orig__P2-15-02__lgbm__s2": {
+  "n": 1046009,
+  "f1": 0.25887194710565375,
+  "precision": 0.9975302222799948,
+  "recall": 0.14873534257195464,
+  "alerts": 7693,
+  "false_alerts": 19,
+  "sec": 60
+ },
+ "CSECICIDS2018orig__P2-16-02__lgbm__s2": {
+  "n": 520500,
+  "f1": 0.28223961669314657,
+  "precision": 0.17745568402114337,
+  "recall": 0.6891952279713461,
+  "alerts": 286804,
+  "false_alerts": 235909,
+  "sec": 69
+ },
+ "CSECICIDS2018orig__P2-20-02__lgbm__s2": {
+  "n": 7396466,
+  "f1": 0.0024089687760585564,
+  "precision": 0.015665796344647518,
+  "recall": 0.0013048060355643285,
+  "alerts": 4979,
+  "false_alerts": 4901,
+  "sec": 50
+ },
+ "CSECICIDS2018orig__P2-21-02__lgbm__s2": {
+  "n": 422199,
+  "f1": 0.0634474925462605,
+  "precision": 0.9985104270109235,
+  "recall": 0.032764716424719356,
+  "alerts": 2014,
+  "false_alerts": 3,
+  "sec": 67
+ },
+ "CSECICIDS2018orig__P3-DDoS_attacks-LOIC-HTTP__lgbm__s2": {
+  "n": 1209074,
+  "f1": 0.0026001733448896593,
+  "precision": 0.35944700460829493,
+  "recall": 0.0013048060355643285,
+  "alerts": 217,
+  "false_alerts": 139,
+  "sec": 64,
+  "held_type": "DDoS attacks-LOIC-HTTP",
+  "unseen_type_recall": 0.0013048060355643285
+ },
+ "CSECICIDS2018orig__P3-DDOS_attack-HOIC__lgbm__s2": {
+  "n": 418269,
+  "f1": 0.0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "alerts": 0,
+  "false_alerts": 0,
+  "sec": 68,
+  "held_type": "DDOS attack-HOIC",
+  "unseen_type_recall": 0.0
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-Hulk__lgbm__s2": {
+  "n": 505937,
+  "f1": 0.14505179397111007,
+  "precision": 0.09220785730886488,
+  "recall": 0.33977599032761835,
+  "alerts": 219439,
+  "false_alerts": 199205,
+  "sec": 62,
+  "held_type": "DoS attacks-Hulk",
+  "unseen_type_recall": 0.33977599032761835
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-GoldenEye__lgbm__s2": {
+  "n": 80462,
+  "f1": 0.643848167539267,
+  "precision": 0.9998475532293307,
+  "recall": 0.4747954923867667,
+  "alerts": 19679,
+  "false_alerts": 3,
+  "sec": 67,
+  "held_type": "DoS attacks-GoldenEye",
+  "unseen_type_recall": 0.4747954923867667
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-SlowHTTPTest__lgbm__s2": {
+  "n": 14333,
+  "f1": 0.0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "alerts": 0,
+  "false_alerts": 0,
+  "sec": 62,
+  "held_type": "DoS attacks-SlowHTTPTest",
+  "unseen_type_recall": 0.0
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-Slowloris__lgbm__s2": {
+  "n": 109870,
+  "f1": 0.6426996324757768,
+  "precision": 0.9995842860112243,
+  "recall": 0.4736064605081741,
+  "alerts": 4811,
+  "false_alerts": 2,
+  "sec": 59,
+  "held_type": "DoS attacks-Slowloris",
+  "unseen_type_recall": 0.4736064605081741
+ },
+ "CSECICIDS2018orig__P3-DDOS_attack-LOIC-UDP__lgbm__s2": {
+  "n": 3413,
+  "f1": 0.998262883613202,
+  "precision": 1.0,
+  "recall": 0.9965317919075144,
+  "alerts": 1724,
+  "false_alerts": 0,
+  "sec": 62,
+  "held_type": "DDOS attack-LOIC-UDP",
+  "unseen_type_recall": 0.9965317919075144
+ },
+ "CSECICIDS2018orig__P1__lgbm__s3": {
+  "n": 9385174,
+  "f1": 0.9977906526991096,
+  "precision": 0.9965495342073435,
+  "recall": 0.9990348664628261,
+  "alerts": 247213,
+  "false_alerts": 853,
+  "sec": 76
+ },
+ "CSECICIDS2018orig__P1__lgbm__s4": {
+  "n": 9385174,
+  "f1": 0.9968358655849805,
+  "precision": 0.994634465384429,
+  "recall": 0.999047032011614,
+  "alerts": 247692,
+  "false_alerts": 1329,
+  "sec": 77
+ },
+ "CSECICIDS2018orig__P1__lr__s0": {
+  "n": 9385174,
+  "f1": 0.549278887787632,
+  "precision": 0.3790995142973043,
+  "recall": 0.9967031362784775,
+  "alerts": 648339,
+  "false_alerts": 402554,
+  "sec": 282
+ },
+ "CSECICIDS2018orig__P2-15-02__lr__s0": {
+  "n": 1046009,
+  "f1": 0.4098326393466343,
+  "precision": 0.35013116870630573,
+  "recall": 0.49407888361275315,
+  "alerts": 72807,
+  "false_alerts": 47315,
+  "sec": 205
+ },
+ "CSECICIDS2018orig__P2-16-02__lr__s0": {
+  "n": 520500,
+  "f1": 0.35037781565060266,
+  "precision": 0.216160323789195,
+  "recall": 0.9242758676723496,
+  "alerts": 315761,
+  "false_alerts": 247506,
+  "sec": 252
+ },
+ "CSECICIDS2018orig__P2-20-02__lr__s0": {
+  "n": 7396466,
+  "f1": 0.0007965355282312334,
+  "precision": 0.0005483181758021517,
+  "recall": 0.0014553605781294434,
+  "alerts": 158667,
+  "false_alerts": 158580,
+  "sec": 102
+ },
+ "CSECICIDS2018orig__P2-21-02__lr__s0": {
+  "n": 422199,
+  "f1": 0.05472731301237616,
+  "precision": 0.9557766721945826,
+  "recall": 0.028170161461133648,
+  "alerts": 1809,
+  "false_alerts": 80,
+  "sec": 202
+ },
+ "CSECICIDS2018orig__P3-DDoS_attacks-LOIC-HTTP__lr__s0": {
+  "n": 1209074,
+  "f1": 0.5762653208363374,
+  "precision": 0.6774171676535732,
+  "recall": 0.5013968115893541,
+  "alerts": 44246,
+  "false_alerts": 14273,
+  "sec": 134,
+  "held_type": "DDoS attacks-LOIC-HTTP",
+  "unseen_type_recall": 0.5013968115893541
+ },
+ "CSECICIDS2018orig__P3-DDOS_attack-HOIC__lr__s0": {
+  "n": 418269,
+  "f1": 0.0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "alerts": 21,
+  "false_alerts": 21,
+  "sec": 186,
+  "held_type": "DDOS attack-HOIC",
+  "unseen_type_recall": 0.0
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-Hulk__lr__s0": {
+  "n": 505937,
+  "f1": 0.6890435225601779,
+  "precision": 0.5257847632678665,
+  "recall": 0.9993450991587043,
+  "alerts": 113187,
+  "false_alerts": 53675,
+  "sec": 248,
+  "held_type": "DoS attacks-Hulk",
+  "unseen_type_recall": 0.9993450991587043
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-GoldenEye__lr__s0": {
+  "n": 80462,
+  "f1": 0.8534017102916868,
+  "precision": 0.9263874759805584,
+  "recall": 0.7910764701623996,
+  "alerts": 35388,
+  "false_alerts": 2605,
+  "sec": 219,
+  "held_type": "DoS attacks-GoldenEye",
+  "unseen_type_recall": 0.7910764701623996
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-SlowHTTPTest__lr__s0": {
+  "n": 14333,
+  "f1": 0.7237517290616216,
+  "precision": 0.9993838570548367,
+  "recall": 0.5672915500839396,
+  "alerts": 8115,
+  "false_alerts": 5,
+  "sec": 252,
+  "held_type": "DoS attacks-SlowHTTPTest",
+  "unseen_type_recall": 0.5672915500839396
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-Slowloris__lr__s0": {
+  "n": 109870,
+  "f1": 0.46360288553700246,
+  "precision": 0.4752301168683421,
+  "recall": 0.4525310222572385,
+  "alerts": 9669,
+  "false_alerts": 5074,
+  "sec": 256,
+  "held_type": "DoS attacks-Slowloris",
+  "unseen_type_recall": 0.4525310222572385
+ },
+ "CSECICIDS2018orig__P3-DDOS_attack-LOIC-UDP__lr__s0": {
+  "n": 3413,
+  "f1": 0.9979751229389644,
+  "precision": 0.9988419224088014,
+  "recall": 0.9971098265895953,
+  "alerts": 1727,
+  "false_alerts": 2,
+  "sec": 244,
+  "held_type": "DDOS attack-LOIC-UDP",
+  "unseen_type_recall": 0.9971098265895953
+ },
+ "CSECICIDS2018orig__P1__lr__s1": {
+  "n": 9385174,
+  "f1": 0.548259792742994,
+  "precision": 0.37810364477830943,
+  "recall": 0.9968815643273669,
+  "alerts": 650163,
+  "false_alerts": 404334,
+  "sec": 301
+ },
+ "CSECICIDS2018orig__P2-15-02__lr__s1": {
+  "n": 1046009,
+  "f1": 0.44833332017152466,
+  "precision": 0.3783085001466002,
+  "recall": 0.5501695900765579,
+  "alerts": 75034,
+  "false_alerts": 46648,
+  "sec": 220
+ },
+ "CSECICIDS2018orig__P2-16-02__lr__s1": {
+  "n": 520500,
+  "f1": 0.3946553888699254,
+  "precision": 0.2509315901959558,
+  "recall": 0.923734207212209,
+  "alerts": 271847,
+  "false_alerts": 203632,
+  "sec": 262
+ },
+ "CSECICIDS2018orig__P2-20-02__lr__s1": {
+  "n": 7396466,
+  "f1": 0.0007965355282312334,
+  "precision": 0.0005483181758021517,
+  "recall": 0.0014553605781294434,
+  "alerts": 158667,
+  "false_alerts": 158580,
+  "sec": 103
+ },
+ "CSECICIDS2018orig__P2-21-02__lr__s1": {
+  "n": 422199,
+  "f1": 0.05461799069119463,
+  "precision": 0.9642258244829514,
+  "recall": 0.028104990468742364,
+  "alerts": 1789,
+  "false_alerts": 64,
+  "sec": 198
+ },
+ "CSECICIDS2018orig__P3-DDoS_attacks-LOIC-HTTP__lr__s1": {
+  "n": 1209074,
+  "f1": 0.5794571395429765,
+  "precision": 0.6863050397270625,
+  "recall": 0.5013968115893541,
+  "alerts": 43673,
+  "false_alerts": 13700,
+  "sec": 133,
+  "held_type": "DDoS attacks-LOIC-HTTP",
+  "unseen_type_recall": 0.5013968115893541
+ },
+ "CSECICIDS2018orig__P3-DDOS_attack-HOIC__lr__s1": {
+  "n": 418269,
+  "f1": 0.0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "alerts": 21,
+  "false_alerts": 21,
+  "sec": 183,
+  "held_type": "DDOS attack-HOIC",
+  "unseen_type_recall": 0.0
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-Hulk__lr__s1": {
+  "n": 505937,
+  "f1": 0.5976239254438821,
+  "precision": 0.42627918138122217,
+  "recall": 0.9992947221709123,
+  "alerts": 139601,
+  "false_alerts": 80092,
+  "sec": 244,
+  "held_type": "DoS attacks-Hulk",
+  "unseen_type_recall": 0.9992947221709123
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-GoldenEye__lr__s1": {
+  "n": 80462,
+  "f1": 0.8479734149723945,
+  "precision": 0.9260995056154088,
+  "recall": 0.7820033300354721,
+  "alerts": 34993,
+  "false_alerts": 2586,
+  "sec": 232,
+  "held_type": "DoS attacks-GoldenEye",
+  "unseen_type_recall": 0.7820033300354721
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-SlowHTTPTest__lr__s1": {
+  "n": 14333,
+  "f1": 0.7506116742397763,
+  "precision": 0.9997672253258846,
+  "recall": 0.6008673754896474,
+  "alerts": 8592,
+  "false_alerts": 2,
+  "sec": 241,
+  "held_type": "DoS attacks-SlowHTTPTest",
+  "unseen_type_recall": 0.6008673754896474
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-Slowloris__lr__s1": {
+  "n": 109870,
+  "f1": 0.4623368771098907,
+  "precision": 0.4733312699886516,
+  "recall": 0.45184163876304906,
+  "alerts": 9693,
+  "false_alerts": 5105,
+  "sec": 239,
+  "held_type": "DoS attacks-Slowloris",
+  "unseen_type_recall": 0.45184163876304906
+ },
+ "CSECICIDS2018orig__P3-DDOS_attack-LOIC-UDP__lr__s1": {
+  "n": 3413,
+  "f1": 0.9979751229389644,
+  "precision": 0.9988419224088014,
+  "recall": 0.9971098265895953,
+  "alerts": 1727,
+  "false_alerts": 2,
+  "sec": 226,
+  "held_type": "DDOS attack-LOIC-UDP",
+  "unseen_type_recall": 0.9971098265895953
+ },
+ "CSECICIDS2018orig__P1__lr__s2": {
+  "n": 9385174,
+  "f1": 0.5536328049335334,
+  "precision": 0.38324919001007224,
+  "recall": 0.996776129571205,
+  "alerts": 641366,
+  "false_alerts": 395563,
+  "sec": 308
+ },
+ "CSECICIDS2018orig__P2-15-02__lr__s2": {
+  "n": 1046009,
+  "f1": 0.42536304496508726,
+  "precision": 0.36067541505387946,
+  "recall": 0.5183254191297606,
+  "alerts": 74147,
+  "false_alerts": 47404,
+  "sec": 197
+ },
+ "CSECICIDS2018orig__P2-16-02__lr__s2": {
+  "n": 520500,
+  "f1": 0.8815487980115733,
+  "precision": 0.8443835480551043,
+  "recall": 0.9221363088547944,
+  "alerts": 80647,
+  "false_alerts": 12550,
+  "sec": 253
+ },
+ "CSECICIDS2018orig__P2-20-02__lr__s2": {
+  "n": 7396466,
+  "f1": 0.0007965355282312334,
+  "precision": 0.0005483181758021517,
+  "recall": 0.0014553605781294434,
+  "alerts": 158667,
+  "false_alerts": 158580,
+  "sec": 104
+ },
+ "CSECICIDS2018orig__P2-21-02__lr__s2": {
+  "n": 422199,
+  "f1": 0.05461799069119463,
+  "precision": 0.9642258244829514,
+  "recall": 0.028104990468742364,
+  "alerts": 1789,
+  "false_alerts": 64,
+  "sec": 197
+ },
+ "CSECICIDS2018orig__P3-DDoS_attacks-LOIC-HTTP__lr__s2": {
+  "n": 1209074,
+  "f1": 0.5786516853932584,
+  "precision": 0.6840495698016752,
+  "recall": 0.5013968115893541,
+  "alerts": 43817,
+  "false_alerts": 13844,
+  "sec": 134,
+  "held_type": "DDoS attacks-LOIC-HTTP",
+  "unseen_type_recall": 0.5013968115893541
+ },
+ "CSECICIDS2018orig__P3-DDOS_attack-HOIC__lr__s2": {
+  "n": 418269,
+  "f1": 0.0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "alerts": 21,
+  "false_alerts": 21,
+  "sec": 208,
+  "held_type": "DDOS attack-HOIC",
+  "unseen_type_recall": 0.0
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-Hulk__lr__s2": {
+  "n": 505937,
+  "f1": 0.4009189424077773,
+  "precision": 0.25076270900755127,
+  "recall": 0.9992947221709123,
+  "alerts": 237312,
+  "false_alerts": 177803,
+  "sec": 253,
+  "held_type": "DoS attacks-Hulk",
+  "unseen_type_recall": 0.9992947221709123
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-GoldenEye__lr__s2": {
+  "n": 80462,
+  "f1": 0.858035494367311,
+  "precision": 0.9270547369600538,
+  "recall": 0.7985811153205763,
+  "alerts": 35698,
+  "false_alerts": 2604,
+  "sec": 241,
+  "held_type": "DoS attacks-GoldenEye",
+  "unseen_type_recall": 0.7985811153205763
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-SlowHTTPTest__lr__s2": {
+  "n": 14333,
+  "f1": 0.7506116742397763,
+  "precision": 0.9997672253258846,
+  "recall": 0.6008673754896474,
+  "alerts": 8592,
+  "false_alerts": 2,
+  "sec": 250,
+  "held_type": "DoS attacks-SlowHTTPTest",
+  "unseen_type_recall": 0.6008673754896474
+ },
+ "CSECICIDS2018orig__P3-DoS_attacks-Slowloris__lr__s2": {
+  "n": 109870,
+  "f1": 0.46507390159951406,
+  "precision": 0.4784419912518225,
+  "recall": 0.4524325389009257,
+  "alerts": 9602,
+  "false_alerts": 5008,
+  "sec": 248,
+  "held_type": "DoS attacks-Slowloris",
+  "unseen_type_recall": 0.4524325389009257
+ },
+ "CSECICIDS2018orig__P3-DDOS_attack-LOIC-UDP__lr__s2": {
+  "n": 3413,
+  "f1": 0.9976851851851852,
+  "precision": 0.9988412514484357,
+  "recall": 0.9965317919075144,
+  "alerts": 1726,
+  "false_alerts": 2,
+  "sec": 238,
+  "held_type": "DDOS attack-LOIC-UDP",
+  "unseen_type_recall": 0.9965317919075144
+ },
+ "CSECICIDS2018orig__P1__lr__s3": {
+  "n": 9385174,
+  "f1": 0.5503099035843069,
+  "precision": 0.3801739361924411,
+  "recall": 0.9960745829244357,
+  "alerts": 646099,
+  "false_alerts": 400469,
+  "sec": 305
+ },
+ "CSECICIDS2018orig__P1__lr__s4": {
+  "n": 9385174,
+  "f1": 0.552802580787347,
+  "precision": 0.38244679444194646,
+  "recall": 0.9968247917663566,
+  "alerts": 642743,
+  "false_alerts": 396928,
+  "sec": 306
+ }
+}

@@ -1,17 +1,66 @@
-# Beyond Flow-Level Accuracy: Explainable Incident-Level DDoS Detection
+# agentic-ids: incident-level DoS/DDoS triage benchmark
 
-Code and results for the article *"Beyond Flow-Level Accuracy: Explainable Incident-Level DDoS Detection with Synthetic Incident Augmentation"* by Adnan Younas (Bahria University) and Habiba Adnan (Virtual University of Pakistan). The article is under review.
+Code and results for the article *"Flow Accuracy Is Not Alert Workload: Benchmarking Incident-Level DoS/DDoS Triage under Distribution Shift"* by Adnan Younas (Bahria University) and Habiba Adnan (Virtual University of Pakistan). The article is under review.
 
-Machine-learning detectors classify DDoS flows almost perfectly on public benchmarks, but analysts act on incidents, not flows. This repository implements a two-agent pipeline that turns flow-level alerts into explainable incident-level decisions:
+Machine-learning detectors reach flow-level F1 above 0.99 on public DoS/DDoS benchmarks, but operators act on incidents. This benchmark measures what reaches the operator: the flows are scored by a flow detector, alerts are grouped into incident candidates per destination and time window, and a triage method decides which candidates become tickets. It reports false tickets per hour, **coverage** (the share of genuine incidents that raise at least one alert) and an **end-to-end F1** that counts attacks without any alert as missed.
 
-- **Monitoring Agent.** A residual MLP with temperature scaling. It scores every flow and emits confidence-tiered alerts.
-- **Correlation Agent.** A standardised, class-balanced logistic regression on ten aggregate features. It groups alerts by service and time window and decides whether each group is a genuine attack.
-- **Composition-controlled synthetic incidents.** These resample real flows together with their out-of-fold detector scores, to create hard positives (low-rate attacks) and hard negatives (benign bursts, mixed traffic).
-- **Incident-level SHAP.** Exact linear SHAP explains every escalation decision.
+## What the benchmark covers
 
-Every incident is built from out-of-fold detector scores. Evaluation uses blocked and leave-one-attack-out folds, a cross-day test and cross-dataset transfer.
+| | |
+|---|---|
+| Datasets | CIC-IDS2017 (corrected release, Liu et al. 2022), CSE-CIC-IDS2018 (4 DoS/DDoS days, original release), CIC-DDoS2019; original CIC-IDS2017 for a label-correction comparison |
+| Flow detectors | LightGBM (strong) and logistic regression (weak), all CICFlowMeter features, identifiers excluded |
+| Protocols | P1 window-grouped 5-fold CV (5 seeds), P2 new capture day, P3 unseen attack type (3 seeds each), X cross-dataset transfer of the triage stage |
+| Triage methods | escalate all, alert-count rule, score threshold, Isolation Forest, LR-3, LR-10, random forest, LightGBM, and LR-10 / LightGBM with synthetic incidents |
+| Statistics | Friedman test, Nemenyi critical difference, Wilcoxon signed-rank tests with Holm correction over 79 tasks |
 
-## Main results
+## Main findings
+
+- Flow F1 above 0.99 can mean 0.7 or 2,941 false tickets per hour, depending on detector and network.
+- Within a dataset, learned triage (random forest, LightGBM) cuts the workload by two to four orders of magnitude.
+- On a new day, the LightGBM detector raises no alert for 59–70% of genuine incidents (CIC-IDS2017, CSE-CIC-IDS2018); no triage method recovers them.
+- Under shift, the weaker logistic-regression detector gives the better pipeline (best end-to-end F1 0.645 vs 0.570 on a new day).
+- Original instead of corrected CIC-IDS2017 labels raise false alerts 21-fold and change the best triage method.
+
+All numbers come from `results_bench/`, produced by the steps below on the authors' desktop (Intel Core i5 12th gen, 16 GB RAM, CPU only).
+
+## Reproducing the benchmark
+
+```bash
+python -m venv env
+env\Scripts\activate          # Linux/macOS: source env/bin/activate
+pip install -r requirements.txt
+```
+
+Download the datasets into `data/raw/` as described in [`data/README.md`](data/README.md), then run:
+
+```bash
+python reproduce/run_bench.py b1    # prepare CIC-IDS2017 (corrected + original) and CSE-CIC-IDS2018
+python reproduce/run_bench.py b2    # sample and prepare CIC-DDoS2019
+python reproduce/run_bench.py b3    # flow scores, CIC-IDS2017
+python reproduce/run_bench.py b4    # flow scores, CIC-DDoS2019
+python reproduce/run_bench.py b5    # flow scores, CSE-CIC-IDS2018
+python reproduce/run_bench.py b6    # flow scores, original CIC-IDS2017
+python reproduce/run_bench.py b7    # incident candidates, 10 triage methods, all protocols
+python reproduce/run_bench.py b8    # coverage, end-to-end metrics, statistics, tables and figures
+```
+
+Every step can be interrupted and restarted. Settings (datasets, seeds, windows, caps) are in `reproduce/bench/config.py`.
+
+| Folder | Contents |
+|---|---|
+| `reproduce/bench/` | benchmark code: `prepare.py`, `scores.py`, `incidents.py`, `coverage.py`, `report.py`, `analysis/` |
+| `results_bench/` | all result files of the reported run; `analysis/` holds the tables and figures of the article |
+| `data/bench/prep_log.json` | per-day flow counts, sampling rates and timestamp formats |
+| `data/bench/candidates/` | incident candidate tables with predictions (if included in the release) |
+
+The prepared flow tables and per-flow scores (several GB) are not included; they are regenerated by steps b1–b6.
+
+## Earlier version (v1.1)
+
+Version 1.1 of this repository accompanied an earlier manuscript on a learned Correlation Agent with synthetic incident augmentation (DOI [10.5281/zenodo.23402290](https://doi.org/10.5281/zenodo.23402290)). Its code is kept in `reproduce/` (`run_all.py`, steps 1–9) with results in `results_local/` and `results_ddos2019_local/`. The benchmark above re-evaluates that method against stronger baselines.
+
+### v1.1 results
 
 All results in `results_local/` and `results_ddos2019_local/` were produced by `reproduce/run_all.py` on the authors' desktop: an Intel Core i5 12th gen with 16 GB of RAM, CPU only, taking about one hour for steps 1–7 and 75 minutes for the robustness steps 8–9. The run logs are in `reproduce/logs/`.
 
@@ -27,7 +76,7 @@ All results in `results_local/` and `results_ddos2019_local/` were produced by `
 
 Synthetic augmentation is a trade-off. It makes the agent robust to rare incident shapes, but it also escalates more isolated single-alert groups. The article discusses this in Section 6.
 
-## Reproducing the results
+### Reproducing the results
 
 ```bash
 python -m venv env
@@ -51,7 +100,7 @@ python reproduce/run_all.py step9    # E7: CIC-DDoS2019 incidents over 5 detecto
 
 Each step writes a log to `reproduce/logs/`. Results go to `results_local/` (CIC-IDS2017) and `results_ddos2019_local/` (CIC-DDoS2019). LightGBM and the logistic-regression baselines are deterministic. The per-flow CIC-DDoS2019 scores were written as pickle files in the reported run. Here they are stored as Parquet files with identical values, to keep the repository small, and the scripts read and write Parquet. The neural Monitoring Agent can differ slightly across hardware and library versions, and so can the incident-level numbers built on its scores.
 
-## Repository structure
+### Repository structure
 
 ```
 reproduce/                 experiment code and run_all.py driver
@@ -73,8 +122,8 @@ data/                      dataset instructions and the CIC-DDoS2019 sampling lo
 
 ## Citation
 
-If you use this code, please cite the article (details in [`CITATION.cff`](CITATION.cff); full reference to be added on publication).
+If you use this benchmark, please cite the article (details in [`CITATION.cff`](CITATION.cff)) and the archived release.
 
 ## License
 
-MIT. See [`LICENSE`](LICENSE). CIC-IDS2017 and CIC-DDoS2019 are subject to the terms of the Canadian Institute for Cybersecurity.
+MIT. See [`LICENSE`](LICENSE). The datasets are subject to the terms of the Canadian Institute for Cybersecurity; the corrected CIC-IDS2017 release to those of its authors.
